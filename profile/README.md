@@ -1,24 +1,29 @@
 # Minami Soft (MinamiSoft)
 
-Official GitHub organization of **Minami Soft**, the game studio behind **[MinamiSoft (Minami Soft Games)](https://minamisoft.com/)**.
+Official GitHub organization of **Minami Soft**, the game studio behind **[Minami Soft Games (MinamiSoft)](https://minamisoft.com/)** — *Play Anywhere, Anytime*.
 
-Minami Soft Games is a multi-language browser and downloadable game platform (English, 日本語, 简体中文, 繁體中文, 한국어) featuring AI story games, browser games, PC games, and Mobile games.
+Minami Soft Games is a five-language game platform (English, 日本語, 简体中文, 繁體中文, 한국어) for browser, PC, and mobile games, including AI story games, visual novels, and arcade titles.
+
+## Official Repositories
+
+- **[`minamisoft-client`](https://github.com/minamisoft/minamisoft-client)** — Official Windows and Android client releases with SHA-256 checksums ([Download page](https://minamisoft.com/download/) · [Latest release](https://github.com/minamisoft/minamisoft-client/releases/latest)).
+- **[`minamisoft-cli`](https://github.com/minamisoft/minamisoft-cli)** — Official [`minamisoft`](https://www.npmjs.com/package/minamisoft) CLI to upload and publish browser games, AI stories, character cards, PC games, and Mobile games from your terminal ([CLI guide](https://minamisoft.com/help/upload-with-cli/)).
 
 ## Live Titles on Minami Soft Games
 
 - **[DreamLabs by Minami Soft](https://minamisoft.com/w/dreamlabs)** — Free-to-play browser AI visual novel maker & interactive story game. Bring your own OpenRouter key (free models supported), generate characters, worlds, and art, or import PNG/JSON/CharX character cards.
 - **[Arena Combat](https://minamisoft.com/w/wh2tkr3d07g)** — Free-to-play 1v1 MMA browser fighting game with 6 fighters, 3-round bouts, and KO replays.
 - **[Marry Me Again](https://minamisoft.com/w/mma)** — Interactive K-drama romance story game in five languages (Episode 1 free to play).
-- **[Secret Clinical Trial Life with My Doctor Big Sister! (白衣のお姉ちゃんと秘密の治験生活！)](https://minamisoft.com/ja/w/wmzrye8d676)** — Browser romance comedy SLG.
+- **[Secret Clinical Trial Life with My Doctor Big Sister! (白衣のお姉ちゃんと秘密の治験生活！)](https://minamisoft.com/ja/w/wmzrye8d676)** — Browser romance comedy simulation game.
 
-## Developer Tools & Creator Program
+## Creator Program
 
-- **[Minami Soft CLI (`minamisoft`)](https://www.npmjs.com/package/minamisoft)** — Upload and publish browser games, DreamLabs stories, character cards, PC games, and Mobile games from your terminal or AI coding tools. See the [Upload with CLI guide](https://minamisoft.com/help/upload-with-cli/).
-- **[Creator Program](https://minamisoft.com/creators/)** — CA$0 registration and listing fees, 80% creator revenue share from the first sale, and built-in five-language store support.
+- **[Minami Soft Games Creator Program](https://minamisoft.com/creators/)** — CA$0 registration and listing fees, 80% creator revenue share from the first sale, and built-in five-language store support.
 
 ## Official Links
 
 - **Website:** [https://minamisoft.com/](https://minamisoft.com/)
+- **Client Downloads:** [https://minamisoft.com/download/](https://minamisoft.com/download/)
 - **Press Kit:** [https://minamisoft.com/press/](https://minamisoft.com/press/)
 - **npm:** [https://www.npmjs.com/package/minamisoft](https://www.npmjs.com/package/minamisoft)
 - **X:** [https://x.com/MinamiSoftGames](https://x.com/MinamiSoftGames)
