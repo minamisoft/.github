@@ -6,6 +6,7 @@ Minami Soft Games is a five-language game platform (English, 日本語, 简体�
 
 ## Official Repositories
 
+- **[`minamisoft-game-starter`](https://github.com/minamisoft/minamisoft-game-starter)** — Zero-dependency starter templates for **Online games** (real-time LLM visual novel with BYOK OpenRouter bridge) and **Arcade** (HTML5 Canvas with `window.MinamiGames.ad`), ready to ship with `minamisoft deploy`.
 - **[`minamisoft-client`](https://github.com/minamisoft/minamisoft-client)** — Official Windows and Android client releases with SHA-256 checksums ([Download page](https://minamisoft.com/download/) · [Latest release](https://github.com/minamisoft/minamisoft-client/releases/latest)).
 - **[`minamisoft-cli`](https://github.com/minamisoft/minamisoft-cli)** — Official [`minamisoft`](https://www.npmjs.com/package/minamisoft) CLI to upload and publish browser games, AI stories, character cards, PC games, and Mobile games from your terminal ([CLI guide](https://minamisoft.com/help/upload-with-cli/)).
 
@@ -29,3 +30,5 @@ Minami Soft Games is a five-language game platform (English, 日本語, 简体�
 - **X:** [https://x.com/MinamiSoftGames](https://x.com/MinamiSoftGames)
 - **YouTube:** [https://www.youtube.com/@minamisoft](https://www.youtube.com/@minamisoft)
 - **TikTok:** [https://www.tiktok.com/@minamisoftgames](https://www.tiktok.com/@minamisoftgames)
+- **Discord:** [https://discord.gg/AC8h6WKwq](https://discord.gg/AC8h6WKwq)
+- **GitHub Discussions:** [https://github.com/orgs/minamisoft/discussions](https://github.com/orgs/minamisoft/discussions)
