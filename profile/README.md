@@ -30,5 +30,5 @@ Minami Soft Games is a five-language game platform (English, 日本語, 简体�
 - **X:** [https://x.com/MinamiSoftGames](https://x.com/MinamiSoftGames)
 - **YouTube:** [https://www.youtube.com/@minamisoft](https://www.youtube.com/@minamisoft)
 - **TikTok:** [https://www.tiktok.com/@minamisoftgames](https://www.tiktok.com/@minamisoftgames)
-- **Discord:** [https://discord.gg/AC8h6WKwq](https://discord.gg/AC8h6WKwq)
+- **Discord:** [https://discord.gg/tn7SGx6mXq](https://discord.gg/tn7SGx6mXq)
 - **GitHub Discussions:** [https://github.com/orgs/minamisoft/discussions](https://github.com/orgs/minamisoft/discussions)
