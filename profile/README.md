@@ -1,8 +1,8 @@
 # Minami Soft (MinamiSoft)
 
-Official GitHub organization of **Minami Soft**, the game studio behind **[Minami Soft Games (MinamiSoft)](https://minamisoft.com/)** — *Play Anywhere, Anytime*.
+**Minami Soft** is a game platform where creators publish their games and players play them in the browser at **[Minami Soft Games](https://minamisoft.com/)**. This is its official GitHub organization.
 
-Minami Soft Games is a five-language game platform (English, 日本語, 简体中文, 繁體中文, 한국어) for browser, PC, and mobile games, including AI story games, visual novels, and arcade titles.
+Minami Soft Games has sections for online, arcade, PC and mobile games and comes in five languages (English, 日本語, 简体中文, 繁體中文, 한국어). Minami Soft also makes games of its own.
 
 ## Official Repositories
 
